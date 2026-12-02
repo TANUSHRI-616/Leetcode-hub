@@ -21,6 +21,7 @@ My Leetcode problem-solving journey using java
 |  |
 | ------- |
 | [2956-find-common-elements-between-two-arrays](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2956-find-common-elements-between-two-arrays) |
+| [3151-special-array-i](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3151-special-array-i) |
 ## Hash Table
 |  |
 | ------- |
