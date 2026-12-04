@@ -23,6 +23,7 @@ My Leetcode problem-solving journey using java
 | ------- |
 | [0001-two-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0001-two-sum) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3151-special-array-i](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3151-special-array-i) |
@@ -49,4 +50,8 @@ My Leetcode problem-solving journey using java
 |  |
 | ------- |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+## Sorting
+|  |
+| ------- |
+| [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 <!---LeetCode Topics End-->
