@@ -41,6 +41,7 @@ My Leetcode problem-solving journey using java
 |  |
 | ------- |
 | [1822-sign-of-the-product-of-an-array](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1822-sign-of-the-product-of-an-array) |
+| [1925-count-square-sum-triples](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1925-count-square-sum-triples) |
 | [2235-add-two-integers](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2469-convert-the-temperature) |
@@ -65,4 +66,8 @@ My Leetcode problem-solving journey using java
 |  |
 | ------- |
 | [1684-count-the-number-of-consistent-strings](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1684-count-the-number-of-consistent-strings) |
+## Enumeration
+|  |
+| ------- |
+| [1925-count-square-sum-triples](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1925-count-square-sum-triples) |
 <!---LeetCode Topics End-->
