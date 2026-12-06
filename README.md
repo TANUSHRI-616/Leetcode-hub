@@ -11,6 +11,7 @@ My Leetcode problem-solving journey using java
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1678-goal-parser-interpretation](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1678-goal-parser-interpretation) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1684-count-the-number-of-consistent-strings) |
+| [1704-determine-if-string-halves-are-alike](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1704-determine-if-string-halves-are-alike) |
 | [1768-merge-strings-alternately](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1768-merge-strings-alternately) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3120-count-the-number-of-special-characters-i) |
@@ -73,6 +74,7 @@ My Leetcode problem-solving journey using java
 |  |
 | ------- |
 | [1684-count-the-number-of-consistent-strings](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1684-count-the-number-of-consistent-strings) |
+| [1704-determine-if-string-halves-are-alike](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1704-determine-if-string-halves-are-alike) |
 ## Enumeration
 |  |
 | ------- |
