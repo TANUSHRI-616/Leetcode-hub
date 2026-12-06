@@ -8,6 +8,7 @@ My Leetcode problem-solving journey using java
 | ------- |
 | [0020-valid-parentheses](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0020-valid-parentheses) |
 | [1108-defanging-an-ip-address](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1108-defanging-an-ip-address) |
+| [1678-goal-parser-interpretation](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1678-goal-parser-interpretation) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1768-merge-strings-alternately](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1768-merge-strings-alternately) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1832-check-if-the-sentence-is-pangram) |
