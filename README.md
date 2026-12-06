@@ -7,6 +7,7 @@ My Leetcode problem-solving journey using java
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0020-valid-parentheses) |
+| [0389-find-the-difference](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0389-find-the-difference) |
 | [1108-defanging-an-ip-address](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1108-defanging-an-ip-address) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1678-goal-parser-interpretation](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1678-goal-parser-interpretation) |
@@ -44,6 +45,7 @@ My Leetcode problem-solving journey using java
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0001-two-sum) |
+| [0389-find-the-difference](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0389-find-the-difference) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2956-find-common-elements-between-two-arrays) |
@@ -69,10 +71,12 @@ My Leetcode problem-solving journey using java
 ## Sorting
 |  |
 | ------- |
+| [0389-find-the-difference](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0389-find-the-difference) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 ## Bit Manipulation
 |  |
 | ------- |
+| [0389-find-the-difference](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0389-find-the-difference) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1684-count-the-number-of-consistent-strings) |
 ## Counting
 |  |
