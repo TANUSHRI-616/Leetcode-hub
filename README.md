@@ -34,6 +34,7 @@ My Leetcode problem-solving journey using java
 | ------- |
 | [0001-two-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0001-two-sum) |
 | [0605-can-place-flowers](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0605-can-place-flowers) |
+| [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
