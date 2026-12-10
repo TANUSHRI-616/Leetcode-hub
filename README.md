@@ -36,6 +36,7 @@ My Leetcode problem-solving journey using java
 | ------- |
 | [0001-two-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0001-two-sum) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0523-continuous-subarray-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0523-continuous-subarray-sum) |
 | [0605-can-place-flowers](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0605-can-place-flowers) |
 | [0881-boats-to-save-people](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0881-boats-to-save-people) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
@@ -52,6 +53,7 @@ My Leetcode problem-solving journey using java
 | ------- |
 | [0001-two-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0001-two-sum) |
 | [0389-find-the-difference](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0389-find-the-difference) |
+| [0523-continuous-subarray-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0523-continuous-subarray-sum) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2956-find-common-elements-between-two-arrays) |
@@ -60,6 +62,7 @@ My Leetcode problem-solving journey using java
 ## Math
 |  |
 | ------- |
+| [0523-continuous-subarray-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0523-continuous-subarray-sum) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1925-count-square-sum-triples](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1925-count-square-sum-triples) |
 | [2235-add-two-integers](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2235-add-two-integers) |
@@ -120,4 +123,12 @@ My Leetcode problem-solving journey using java
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0881-boats-to-save-people) |
+## Prefix Sum
+|  |
+| ------- |
+| [0523-continuous-subarray-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0523-continuous-subarray-sum) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0523-continuous-subarray-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0523-continuous-subarray-sum) |
 <!---LeetCode Topics End-->
