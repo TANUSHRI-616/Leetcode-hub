@@ -1,28 +1,29 @@
 class Solution {
     public int[] findMissingAndRepeatedValues(int[][] grid) {
-        int i,j;
-        int n=grid.length;
-        int[] arr=new int[(n*n)+1];
-        int repeated=-1;
-        int missing=-1;
-        for(i=0; i<grid.length; i++){
-            for(j=0; j<grid.length; j++){
-                int num=grid[i][j];
-                arr[num]++;
 
+        int n = grid.length;
+        int[] freq = new int[n * n + 1];
 
-                
+        // Count the frequency of each number
+        for (int i = 0; i < n; i++) {
+            for (int j = 0; j < n; j++) {
+                freq[grid[i][j]]++;
             }
         }
-        for(i=1; i<arr.length; i++){
-            if(arr[i]==2){
-                repeated=i;
+
+        int repeated = 0;
+        int missing = 0;
+
+        // Find repeated and missing numbers
+        for (int i = 1; i <= n * n; i++) {
+            if (freq[i] == 2) {
+                repeated = i;
             }
-            if(arr[i]==0){
-                missing=i;
+            else if (freq[i] == 0) {
+                missing = i;
             }
         }
-        return new int[]{repeated,missing};
-        
+
+        return new int[]{repeated, missing};
     }
 }
