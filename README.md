@@ -69,6 +69,7 @@ My Leetcode problem-solving journey using java
 | [1822-sign-of-the-product-of-an-array](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1925-count-square-sum-triples](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1925-count-square-sum-triples) |
 | [2235-add-two-integers](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2235-add-two-integers) |
+| [2396-strictly-palindromic-number](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2396-strictly-palindromic-number) |
 | [2413-smallest-even-multiple](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2469-convert-the-temperature) |
 | [2652-sum-multiples](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2652-sum-multiples) |
@@ -110,6 +111,7 @@ My Leetcode problem-solving journey using java
 | [1768-merge-strings-alternately](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1768-merge-strings-alternately) |
 | [2000-reverse-prefix-of-word](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2000-reverse-prefix-of-word) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2108-find-first-palindromic-string-in-the-array) |
+| [2396-strictly-palindromic-number](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2396-strictly-palindromic-number) |
 ## Greedy
 |  |
 | ------- |
@@ -135,4 +137,8 @@ My Leetcode problem-solving journey using java
 |  |
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0523-continuous-subarray-sum) |
+## Brainteaser
+|  |
+| ------- |
+| [2396-strictly-palindromic-number](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2396-strictly-palindromic-number) |
 <!---LeetCode Topics End-->
