@@ -6,12 +6,10 @@ class Solution {
         int dig,d;
         while(num>0){
             dig=num%10;
-            freq[dig]++;
+            sum+=dig;
             num=num/10;
         }
-        for(d=0; d<10; d++){
-            sum+=d*freq[d];
-        }
+        
         return sum;
 
         
