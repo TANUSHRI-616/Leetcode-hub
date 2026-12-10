@@ -1,6 +1,6 @@
 class Solution {
     public int digitFrequencyScore(int n) {
-        int[] freq=new int[10];
+       
         int num=n;
         int sum=0;
         int dig,d;
