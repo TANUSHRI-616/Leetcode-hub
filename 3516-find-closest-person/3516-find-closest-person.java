@@ -1,9 +1,11 @@
 class Solution {
     public int findClosest(int x, int y, int z) {
-        if(Math.abs(x-z)>Math.abs(y-z)){
+        int d1=Math.abs(x-z);
+        int d2=Math.abs(y-z);
+        if(d1>d2){
             return 2;
         }
-        else if(Math.abs(x-z)==Math.abs(y-z)){
+        else if(d1==d2){
             return 0;
         }
         return 1;
