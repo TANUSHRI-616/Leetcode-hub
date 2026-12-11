@@ -78,6 +78,7 @@ My Leetcode problem-solving journey using java
 | [2396-strictly-palindromic-number](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2396-strictly-palindromic-number) |
 | [2413-smallest-even-multiple](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2469-convert-the-temperature) |
+| [2485-find-the-pivot-integer](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2485-find-the-pivot-integer) |
 | [2652-sum-multiples](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2652-sum-multiples) |
 | [2843-count-symmetric-integers](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2843-count-symmetric-integers) |
 | [2965-find-missing-and-repeated-values](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2965-find-missing-and-repeated-values) |
@@ -144,6 +145,7 @@ My Leetcode problem-solving journey using java
 |  |
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0523-continuous-subarray-sum) |
+| [2485-find-the-pivot-integer](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2485-find-the-pivot-integer) |
 ## Pigeonhole Principle
 |  |
 | ------- |
