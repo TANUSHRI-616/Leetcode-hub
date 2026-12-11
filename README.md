@@ -70,6 +70,7 @@ My Leetcode problem-solving journey using java
 | ------- |
 | [0013-roman-to-integer](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0013-roman-to-integer) |
 | [0523-continuous-subarray-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0523-continuous-subarray-sum) |
+| [1025-divisor-game](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1025-divisor-game) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1925-count-square-sum-triples](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1925-count-square-sum-triples) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -150,6 +151,7 @@ My Leetcode problem-solving journey using java
 ## Brainteaser
 |  |
 | ------- |
+| [1025-divisor-game](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1025-divisor-game) |
 | [2396-strictly-palindromic-number](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2396-strictly-palindromic-number) |
 ## Euclidean Algorithm
 |  |
@@ -163,4 +165,16 @@ My Leetcode problem-solving journey using java
 |  |
 | ------- |
 | [2965-find-missing-and-repeated-values](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2965-find-missing-and-repeated-values) |
+## Dynamic Programming
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1025-divisor-game) |
+## Game Theory
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1025-divisor-game) |
+## Impartial Game
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1025-divisor-game) |
 <!---LeetCode Topics End-->
