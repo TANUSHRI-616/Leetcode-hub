@@ -83,6 +83,7 @@ My Leetcode problem-solving journey using java
 | [2652-sum-multiples](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2652-sum-multiples) |
 | [2843-count-symmetric-integers](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2843-count-symmetric-integers) |
 | [2965-find-missing-and-repeated-values](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2965-find-missing-and-repeated-values) |
+| [3516-find-closest-person](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3516-find-closest-person) |
 | [3783-mirror-distance-of-an-integer](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3783-mirror-distance-of-an-integer) |
 | [3945-digit-frequency-score](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3945-digit-frequency-score) |
 ## Number Theory
