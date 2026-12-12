@@ -51,6 +51,7 @@ My Leetcode problem-solving journey using java
 | [2956-find-common-elements-between-two-arrays](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2956-find-common-elements-between-two-arrays) |
 | [2965-find-missing-and-repeated-values](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2965-find-missing-and-repeated-values) |
 | [3151-special-array-i](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3151-special-array-i) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
@@ -88,6 +89,7 @@ My Leetcode problem-solving journey using java
 | [2965-find-missing-and-repeated-values](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2965-find-missing-and-repeated-values) |
 | [3516-find-closest-person](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3516-find-closest-person) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3658-gcd-of-odd-and-even-sums) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 | [3783-mirror-distance-of-an-integer](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3783-mirror-distance-of-an-integer) |
 | [3945-digit-frequency-score](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3945-digit-frequency-score) |
@@ -107,6 +109,7 @@ My Leetcode problem-solving journey using java
 | [0389-find-the-difference](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0389-find-the-difference) |
 | [0881-boats-to-save-people](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0881-boats-to-save-people) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -140,6 +143,7 @@ My Leetcode problem-solving journey using java
 | [0605-can-place-flowers](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0605-can-place-flowers) |
 | [0881-boats-to-save-people](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0881-boats-to-save-people) |
 | [1323-maximum-69-number](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1323-maximum-69-number) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Simulation
 |  |
 | ------- |
