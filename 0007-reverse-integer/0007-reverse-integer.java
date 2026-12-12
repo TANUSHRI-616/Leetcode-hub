@@ -1,22 +1,17 @@
 class Solution {
     public int reverse(int x) {
-        int dig, rev = 0;
+        int num=Math.abs(x);
+        int reversed=0;
+        int remainder=0;
 
-        while(x != 0) {
-            dig = x % 10;
-
-            if(rev > Integer.MAX_VALUE / 10 ||
-               (rev == Integer.MAX_VALUE / 10 && dig > 7))
+        while(num!=0){
+            remainder=num%10;
+            if(reversed>(Integer.MAX_VALUE-remainder)/10){
                 return 0;
-
-            if(rev < Integer.MIN_VALUE / 10 ||
-               (rev == Integer.MIN_VALUE / 10 && dig < -8))
-                return 0;
-
-            rev = rev * 10 + dig;
-            x = x / 10;
+            }
+            reversed=(reversed*10)+remainder;
+            num=num/10;
         }
-
-        return rev;
+        return (x<0)?(-reversed):(reversed);
     }
 }
