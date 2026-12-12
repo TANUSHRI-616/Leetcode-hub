@@ -70,6 +70,7 @@ My Leetcode problem-solving journey using java
 | ------- |
 | [0007-reverse-integer](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0007-reverse-integer) |
 | [0013-roman-to-integer](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0013-roman-to-integer) |
+| [0029-divide-two-integers](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0029-divide-two-integers) |
 | [0523-continuous-subarray-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0523-continuous-subarray-sum) |
 | [1025-divisor-game](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1025-divisor-game) |
 | [1716-calculate-money-in-leetcode-bank](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1716-calculate-money-in-leetcode-bank) |
@@ -105,6 +106,7 @@ My Leetcode problem-solving journey using java
 ## Bit Manipulation
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0029-divide-two-integers) |
 | [0389-find-the-difference](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0389-find-the-difference) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1684-count-the-number-of-consistent-strings) |
 ## Counting
