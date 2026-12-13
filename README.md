@@ -81,6 +81,7 @@ My Leetcode problem-solving journey using java
 | [1323-maximum-69-number](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1323-maximum-69-number) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1716-calculate-money-in-leetcode-bank](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1716-calculate-money-in-leetcode-bank) |
+| [1780-check-if-number-is-a-sum-of-powers-of-three](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1780-check-if-number-is-a-sum-of-powers-of-three) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1925-count-square-sum-triples](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1925-count-square-sum-triples) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1979-find-greatest-common-divisor-of-array) |
