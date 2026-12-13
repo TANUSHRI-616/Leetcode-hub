@@ -100,6 +100,7 @@ My Leetcode problem-solving journey using java
 | [3783-mirror-distance-of-an-integer](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3783-mirror-distance-of-an-integer) |
 | [3894-traffic-signal-color](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3894-traffic-signal-color) |
 | [3945-digit-frequency-score](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3945-digit-frequency-score) |
+| [3959-check-good-integer](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3959-check-good-integer) |
 ## Number Theory
 |  |
 | ------- |
@@ -160,6 +161,7 @@ My Leetcode problem-solving journey using java
 | ------- |
 | [0844-backspace-string-compare](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0844-backspace-string-compare) |
 | [3894-traffic-signal-color](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3894-traffic-signal-color) |
+| [3959-check-good-integer](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3959-check-good-integer) |
 ## Binary Search
 |  |
 | ------- |
