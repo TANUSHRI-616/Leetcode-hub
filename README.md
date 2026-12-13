@@ -72,6 +72,7 @@ My Leetcode problem-solving journey using java
 | [0007-reverse-integer](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0007-reverse-integer) |
 | [0013-roman-to-integer](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0029-divide-two-integers) |
+| [0509-fibonacci-number](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0523-continuous-subarray-sum) |
 | [1025-divisor-game](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1025-divisor-game) |
 | [1323-maximum-69-number](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1323-maximum-69-number) |
@@ -185,6 +186,7 @@ My Leetcode problem-solving journey using java
 ## Dynamic Programming
 |  |
 | ------- |
+| [0509-fibonacci-number](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0509-fibonacci-number) |
 | [1025-divisor-game](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1025-divisor-game) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 ## Game Theory
@@ -195,4 +197,12 @@ My Leetcode problem-solving journey using java
 |  |
 | ------- |
 | [1025-divisor-game](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1025-divisor-game) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
