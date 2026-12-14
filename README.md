@@ -27,6 +27,7 @@ My Leetcode problem-solving journey using java
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0020-valid-parentheses) |
+| [0682-baseball-game](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0844-backspace-string-compare) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [2000-reverse-prefix-of-word](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2000-reverse-prefix-of-word) |
@@ -41,6 +42,7 @@ My Leetcode problem-solving journey using java
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0523-continuous-subarray-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0523-continuous-subarray-sum) |
 | [0605-can-place-flowers](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0605-can-place-flowers) |
+| [0682-baseball-game](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0682-baseball-game) |
 | [0881-boats-to-save-people](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0881-boats-to-save-people) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1395-count-number-of-teams](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1395-count-number-of-teams) |
@@ -169,6 +171,7 @@ My Leetcode problem-solving journey using java
 ## Simulation
 |  |
 | ------- |
+| [0682-baseball-game](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0844-backspace-string-compare) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2180-count-integers-with-even-digit-sum) |
 | [3894-traffic-signal-color](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3894-traffic-signal-color) |
