@@ -86,6 +86,7 @@ My Leetcode problem-solving journey using java
 | [1925-count-square-sum-triples](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1925-count-square-sum-triples) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2119-a-number-after-a-double-reversal](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2119-a-number-after-a-double-reversal) |
+| [2180-count-integers-with-even-digit-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2235-add-two-integers](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2235-add-two-integers) |
 | [2396-strictly-palindromic-number](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2396-strictly-palindromic-number) |
 | [2413-smallest-even-multiple](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2413-smallest-even-multiple) |
@@ -164,6 +165,7 @@ My Leetcode problem-solving journey using java
 |  |
 | ------- |
 | [0844-backspace-string-compare](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0844-backspace-string-compare) |
+| [2180-count-integers-with-even-digit-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2180-count-integers-with-even-digit-sum) |
 | [3894-traffic-signal-color](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3894-traffic-signal-color) |
 | [3959-check-good-integer](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3959-check-good-integer) |
 ## Binary Search
