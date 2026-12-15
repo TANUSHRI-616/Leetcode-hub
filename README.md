@@ -84,6 +84,7 @@ My Leetcode problem-solving journey using java
 | [1025-divisor-game](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1025-divisor-game) |
 | [1323-maximum-69-number](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1323-maximum-69-number) |
 | [1492-the-kth-factor-of-n](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1492-the-kth-factor-of-n) |
+| [1518-water-bottles](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1518-water-bottles) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1716-calculate-money-in-leetcode-bank](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1716-calculate-money-in-leetcode-bank) |
 | [1742-maximum-number-of-balls-in-a-box](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1742-maximum-number-of-balls-in-a-box) |
@@ -179,6 +180,7 @@ My Leetcode problem-solving journey using java
 | ------- |
 | [0682-baseball-game](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0844-backspace-string-compare) |
+| [1518-water-bottles](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1518-water-bottles) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2180-count-integers-with-even-digit-sum) |
 | [3894-traffic-signal-color](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3894-traffic-signal-color) |
 | [3959-check-good-integer](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3959-check-good-integer) |
