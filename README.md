@@ -105,6 +105,7 @@ My Leetcode problem-solving journey using java
 | [2769-find-the-maximum-achievable-number](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2769-find-the-maximum-achievable-number) |
 | [2843-count-symmetric-integers](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2843-count-symmetric-integers) |
 | [2965-find-missing-and-repeated-values](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2965-find-missing-and-repeated-values) |
+| [3345-smallest-divisible-digit-product-i](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3516-find-closest-person](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3516-find-closest-person) |
 | [3536-maximum-product-of-two-digits](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3536-maximum-product-of-two-digits) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3658-gcd-of-odd-and-even-sums) |
@@ -155,6 +156,7 @@ My Leetcode problem-solving journey using java
 | ------- |
 | [1925-count-square-sum-triples](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1925-count-square-sum-triples) |
 | [2843-count-symmetric-integers](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2843-count-symmetric-integers) |
+| [3345-smallest-divisible-digit-product-i](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 | [3954-sum-of-compatible-numbers-in-range-i](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
 ## Two Pointers
