@@ -78,6 +78,7 @@ My Leetcode problem-solving journey using java
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2185-counting-words-with-a-given-prefix) |
+| [2215-find-the-difference-of-two-arrays](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2614-prime-in-diagonal](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2614-prime-in-diagonal) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2956-find-common-elements-between-two-arrays) |
@@ -97,6 +98,7 @@ My Leetcode problem-solving journey using java
 | [1684-count-the-number-of-consistent-strings](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1742-maximum-number-of-balls-in-a-box](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1742-maximum-number-of-balls-in-a-box) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [2215-find-the-difference-of-two-arrays](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2956-find-common-elements-between-two-arrays) |
 | [2965-find-missing-and-repeated-values](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2965-find-missing-and-repeated-values) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3120-count-the-number-of-special-characters-i) |
