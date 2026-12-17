@@ -49,6 +49,7 @@ My Leetcode problem-solving journey using java
 | [0048-rotate-image](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0048-rotate-image) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0189-rotate-array) |
+| [0238-product-of-array-except-self](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0238-product-of-array-except-self) |
 | [0240-search-a-2d-matrix-ii](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0240-search-a-2d-matrix-ii) |
 | [0523-continuous-subarray-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0523-continuous-subarray-sum) |
 | [0605-can-place-flowers](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0605-can-place-flowers) |
@@ -228,6 +229,7 @@ My Leetcode problem-solving journey using java
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0238-product-of-array-except-self) |
 | [0523-continuous-subarray-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0523-continuous-subarray-sum) |
 | [2485-find-the-pivot-integer](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2485-find-the-pivot-integer) |
 ## Pigeonhole Principle
