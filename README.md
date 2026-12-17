@@ -57,6 +57,7 @@ My Leetcode problem-solving journey using java
 | [0523-continuous-subarray-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0523-continuous-subarray-sum) |
 | [0605-can-place-flowers](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0605-can-place-flowers) |
 | [0682-baseball-game](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0682-baseball-game) |
+| [0724-find-pivot-index](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0724-find-pivot-index) |
 | [0867-transpose-matrix](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0867-transpose-matrix) |
 | [0881-boats-to-save-people](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0881-boats-to-save-people) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
@@ -238,6 +239,7 @@ My Leetcode problem-solving journey using java
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0238-product-of-array-except-self) |
 | [0523-continuous-subarray-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0523-continuous-subarray-sum) |
+| [0724-find-pivot-index](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0724-find-pivot-index) |
 | [2485-find-the-pivot-integer](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2485-find-the-pivot-integer) |
 ## Pigeonhole Principle
 |  |
