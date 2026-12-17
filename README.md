@@ -51,6 +51,7 @@ My Leetcode problem-solving journey using java
 | [0189-rotate-array](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0189-rotate-array) |
 | [0238-product-of-array-except-self](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0238-product-of-array-except-self) |
 | [0240-search-a-2d-matrix-ii](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0240-search-a-2d-matrix-ii) |
+| [0283-move-zeroes](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0283-move-zeroes) |
 | [0523-continuous-subarray-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0523-continuous-subarray-sum) |
 | [0605-can-place-flowers](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0605-can-place-flowers) |
 | [0682-baseball-game](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0682-baseball-game) |
@@ -190,6 +191,7 @@ My Leetcode problem-solving journey using java
 | [0151-reverse-words-in-a-string](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0151-reverse-words-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0345-reverse-vowels-of-a-string) |
 | [0844-backspace-string-compare](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0844-backspace-string-compare) |
 | [0881-boats-to-save-people](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0881-boats-to-save-people) |
