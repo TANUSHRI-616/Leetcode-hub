@@ -60,6 +60,7 @@ My Leetcode problem-solving journey using java
 | [0724-find-pivot-index](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0724-find-pivot-index) |
 | [0867-transpose-matrix](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0867-transpose-matrix) |
 | [0881-boats-to-save-people](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0881-boats-to-save-people) |
+| [1207-unique-number-of-occurrences](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1207-unique-number-of-occurrences) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1395-count-number-of-teams](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1395-count-number-of-teams) |
@@ -89,6 +90,7 @@ My Leetcode problem-solving journey using java
 | [0013-roman-to-integer](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0013-roman-to-integer) |
 | [0389-find-the-difference](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0389-find-the-difference) |
 | [0523-continuous-subarray-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0523-continuous-subarray-sum) |
+| [1207-unique-number-of-occurrences](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1207-unique-number-of-occurrences) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1742-maximum-number-of-balls-in-a-box](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1742-maximum-number-of-balls-in-a-box) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1832-check-if-the-sentence-is-pangram) |
