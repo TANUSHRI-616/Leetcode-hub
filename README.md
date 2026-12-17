@@ -70,6 +70,7 @@ My Leetcode problem-solving journey using java
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1572-matrix-diagonal-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1572-matrix-diagonal-sum) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -91,6 +92,7 @@ My Leetcode problem-solving journey using java
 | [0389-find-the-difference](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0389-find-the-difference) |
 | [0523-continuous-subarray-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0523-continuous-subarray-sum) |
 | [1207-unique-number-of-occurrences](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1207-unique-number-of-occurrences) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1742-maximum-number-of-balls-in-a-box](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1742-maximum-number-of-balls-in-a-box) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1832-check-if-the-sentence-is-pangram) |
@@ -167,6 +169,7 @@ My Leetcode problem-solving journey using java
 | [0881-boats-to-save-people](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0881-boats-to-save-people) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1561-maximum-number-of-coins-you-can-get) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1679-max-number-of-k-sum-pairs) |
 | [3536-maximum-product-of-two-digits](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3536-maximum-product-of-two-digits) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Bit Manipulation
@@ -203,6 +206,7 @@ My Leetcode problem-solving journey using java
 | [0844-backspace-string-compare](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0844-backspace-string-compare) |
 | [0881-boats-to-save-people](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0881-boats-to-save-people) |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1768-merge-strings-alternately](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1768-merge-strings-alternately) |
 | [2000-reverse-prefix-of-word](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2000-reverse-prefix-of-word) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2108-find-first-palindromic-string-in-the-array) |
