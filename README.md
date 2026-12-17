@@ -8,6 +8,7 @@ My Leetcode problem-solving journey using java
 | ------- |
 | [0013-roman-to-integer](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0020-valid-parentheses) |
+| [0345-reverse-vowels-of-a-string](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0345-reverse-vowels-of-a-string) |
 | [0389-find-the-difference](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0389-find-the-difference) |
 | [0657-robot-return-to-origin](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0657-robot-return-to-origin) |
 | [0844-backspace-string-compare](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0844-backspace-string-compare) |
@@ -185,6 +186,7 @@ My Leetcode problem-solving journey using java
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0189-rotate-array) |
+| [0345-reverse-vowels-of-a-string](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0345-reverse-vowels-of-a-string) |
 | [0844-backspace-string-compare](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0844-backspace-string-compare) |
 | [0881-boats-to-save-people](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0881-boats-to-save-people) |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
