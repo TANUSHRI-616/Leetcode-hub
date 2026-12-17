@@ -11,6 +11,7 @@ My Leetcode problem-solving journey using java
 | [0151-reverse-words-in-a-string](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0151-reverse-words-in-a-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0345-reverse-vowels-of-a-string) |
 | [0389-find-the-difference](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0389-find-the-difference) |
+| [0392-is-subsequence](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0392-is-subsequence) |
 | [0657-robot-return-to-origin](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0657-robot-return-to-origin) |
 | [0844-backspace-string-compare](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0844-backspace-string-compare) |
 | [1108-defanging-an-ip-address](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1108-defanging-an-ip-address) |
@@ -193,6 +194,7 @@ My Leetcode problem-solving journey using java
 | [0189-rotate-array](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0345-reverse-vowels-of-a-string) |
+| [0392-is-subsequence](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0392-is-subsequence) |
 | [0844-backspace-string-compare](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0844-backspace-string-compare) |
 | [0881-boats-to-save-people](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0881-boats-to-save-people) |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
@@ -264,6 +266,7 @@ My Leetcode problem-solving journey using java
 ## Dynamic Programming
 |  |
 | ------- |
+| [0392-is-subsequence](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0509-fibonacci-number) |
 | [1025-divisor-game](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1025-divisor-game) |
 | [1395-count-number-of-teams](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1395-count-number-of-teams) |
