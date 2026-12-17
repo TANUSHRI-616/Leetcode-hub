@@ -47,6 +47,7 @@ My Leetcode problem-solving journey using java
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0011-container-with-most-water) |
 | [0048-rotate-image](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0048-rotate-image) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0189-rotate-array) |
@@ -189,6 +190,7 @@ My Leetcode problem-solving journey using java
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0011-container-with-most-water) |
 | [0151-reverse-words-in-a-string](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0151-reverse-words-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0189-rotate-array) |
@@ -205,6 +207,7 @@ My Leetcode problem-solving journey using java
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0011-container-with-most-water) |
 | [0605-can-place-flowers](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0605-can-place-flowers) |
 | [0881-boats-to-save-people](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0881-boats-to-save-people) |
 | [1323-maximum-69-number](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1323-maximum-69-number) |
