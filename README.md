@@ -39,6 +39,7 @@ My Leetcode problem-solving journey using java
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0001-two-sum) |
+| [0048-rotate-image](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0048-rotate-image) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0189-rotate-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0240-search-a-2d-matrix-ii) |
@@ -84,6 +85,7 @@ My Leetcode problem-solving journey using java
 | [0007-reverse-integer](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0007-reverse-integer) |
 | [0013-roman-to-integer](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0029-divide-two-integers) |
+| [0048-rotate-image](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0189-rotate-array) |
 | [0509-fibonacci-number](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0523-continuous-subarray-sum) |
@@ -229,6 +231,7 @@ My Leetcode problem-solving journey using java
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0048-rotate-image) |
 | [0240-search-a-2d-matrix-ii](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0240-search-a-2d-matrix-ii) |
 | [0867-transpose-matrix](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0867-transpose-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1572-matrix-diagonal-sum) |
