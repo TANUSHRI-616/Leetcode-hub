@@ -41,6 +41,7 @@ My Leetcode problem-solving journey using java
 | [0001-two-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0001-two-sum) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0189-rotate-array) |
+| [0240-search-a-2d-matrix-ii](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0240-search-a-2d-matrix-ii) |
 | [0523-continuous-subarray-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0523-continuous-subarray-sum) |
 | [0605-can-place-flowers](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0605-can-place-flowers) |
 | [0682-baseball-game](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0682-baseball-game) |
@@ -196,6 +197,7 @@ My Leetcode problem-solving journey using java
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0240-search-a-2d-matrix-ii](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0240-search-a-2d-matrix-ii) |
 ## Timsort
 |  |
 | ------- |
@@ -225,6 +227,7 @@ My Leetcode problem-solving journey using java
 ## Matrix
 |  |
 | ------- |
+| [0240-search-a-2d-matrix-ii](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0240-search-a-2d-matrix-ii) |
 | [1572-matrix-diagonal-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1572-matrix-diagonal-sum) |
 | [2965-find-missing-and-repeated-values](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2965-find-missing-and-repeated-values) |
 ## Dynamic Programming
@@ -264,4 +267,8 @@ My Leetcode problem-solving journey using java
 |  |
 | ------- |
 | [1492-the-kth-factor-of-n](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1492-the-kth-factor-of-n) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0240-search-a-2d-matrix-ii](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0240-search-a-2d-matrix-ii) |
 <!---LeetCode Topics End-->
