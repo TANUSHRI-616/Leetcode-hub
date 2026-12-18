@@ -300,6 +300,7 @@ My Leetcode problem-solving journey using java
 ## Recursion
 |  |
 | ------- |
+| [0206-reverse-linked-list](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0206-reverse-linked-list) |
 | [0509-fibonacci-number](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
@@ -329,5 +330,6 @@ My Leetcode problem-solving journey using java
 ## Linked List
 |  |
 | ------- |
+| [0206-reverse-linked-list](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0206-reverse-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0876-middle-of-the-linked-list) |
 <!---LeetCode Topics End-->
