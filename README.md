@@ -56,6 +56,7 @@ My Leetcode problem-solving journey using java
 | [0283-move-zeroes](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0283-move-zeroes) |
 | [0523-continuous-subarray-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0523-continuous-subarray-sum) |
 | [0605-can-place-flowers](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0605-can-place-flowers) |
+| [0643-maximum-average-subarray-i](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0643-maximum-average-subarray-i) |
 | [0682-baseball-game](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0682-baseball-game) |
 | [0724-find-pivot-index](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0724-find-pivot-index) |
 | [0867-transpose-matrix](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0867-transpose-matrix) |
@@ -332,4 +333,8 @@ My Leetcode problem-solving journey using java
 | ------- |
 | [0206-reverse-linked-list](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0206-reverse-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0876-middle-of-the-linked-list) |
+## Sliding Window
+|  |
+| ------- |
+| [0643-maximum-average-subarray-i](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0643-maximum-average-subarray-i) |
 <!---LeetCode Topics End-->
