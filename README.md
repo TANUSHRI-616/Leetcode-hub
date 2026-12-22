@@ -139,6 +139,7 @@ My Leetcode problem-solving journey using java
 | [2469-convert-the-temperature](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2469-convert-the-temperature) |
 | [2485-find-the-pivot-integer](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2485-find-the-pivot-integer) |
 | [2544-alternating-digit-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2544-alternating-digit-sum) |
+| [2582-pass-the-pillow](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2582-pass-the-pillow) |
 | [2614-prime-in-diagonal](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2614-prime-in-diagonal) |
 | [2652-sum-multiples](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2652-sum-multiples) |
 | [2769-find-the-maximum-achievable-number](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2769-find-the-maximum-achievable-number) |
@@ -244,6 +245,7 @@ My Leetcode problem-solving journey using java
 | [1518-water-bottles](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1518-water-bottles) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2180-count-integers-with-even-digit-sum) |
+| [2582-pass-the-pillow](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2582-pass-the-pillow) |
 | [3894-traffic-signal-color](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3894-traffic-signal-color) |
 | [3959-check-good-integer](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3959-check-good-integer) |
 ## Binary Search
