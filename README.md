@@ -30,6 +30,7 @@ My Leetcode problem-solving journey using java
 | [2255-count-prefixes-of-a-given-string](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2255-count-prefixes-of-a-given-string) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3120-count-the-number-of-special-characters-i) |
 | [3146-permutation-difference-between-two-strings](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3146-permutation-difference-between-two-strings) |
+| [3794-reverse-string-prefix](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3794-reverse-string-prefix) |
 | [3894-traffic-signal-color](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
@@ -218,6 +219,7 @@ My Leetcode problem-solving journey using java
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2396-strictly-palindromic-number](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2396-strictly-palindromic-number) |
+| [3794-reverse-string-prefix](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3794-reverse-string-prefix) |
 ## Greedy
 |  |
 | ------- |
