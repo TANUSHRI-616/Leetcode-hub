@@ -118,6 +118,7 @@ My Leetcode problem-solving journey using java
 | [0029-divide-two-integers](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0029-divide-two-integers) |
 | [0048-rotate-image](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0189-rotate-array) |
+| [0319-bulb-switcher](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0523-continuous-subarray-sum) |
 | [1025-divisor-game](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1025-divisor-game) |
@@ -275,6 +276,7 @@ My Leetcode problem-solving journey using java
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1025-divisor-game) |
 | [2396-strictly-palindromic-number](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2396-strictly-palindromic-number) |
 ## Euclidean Algorithm
