@@ -51,6 +51,7 @@ My Leetcode problem-solving journey using java
 | [0001-two-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0011-container-with-most-water) |
 | [0048-rotate-image](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0048-rotate-image) |
+| [0136-single-number](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0189-rotate-array) |
 | [0238-product-of-array-except-self](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0238-product-of-array-except-self) |
@@ -189,6 +190,7 @@ My Leetcode problem-solving journey using java
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0029-divide-two-integers) |
+| [0136-single-number](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0136-single-number) |
 | [0389-find-the-difference](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0389-find-the-difference) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1684-count-the-number-of-consistent-strings) |
 | [3954-sum-of-compatible-numbers-in-range-i](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
