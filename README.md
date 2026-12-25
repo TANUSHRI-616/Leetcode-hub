@@ -123,6 +123,7 @@ My Leetcode problem-solving journey using java
 | [0319-bulb-switcher](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0523-continuous-subarray-sum) |
+| [0672-bulb-switcher-ii](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0672-bulb-switcher-ii) |
 | [1025-divisor-game](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1025-divisor-game) |
 | [1323-maximum-69-number](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1323-maximum-69-number) |
 | [1492-the-kth-factor-of-n](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1492-the-kth-factor-of-n) |
@@ -192,6 +193,7 @@ My Leetcode problem-solving journey using java
 | [0029-divide-two-integers](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0029-divide-two-integers) |
 | [0136-single-number](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0136-single-number) |
 | [0389-find-the-difference](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0389-find-the-difference) |
+| [0672-bulb-switcher-ii](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0672-bulb-switcher-ii) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1684-count-the-number-of-consistent-strings) |
 | [3954-sum-of-compatible-numbers-in-range-i](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
 ## Counting
@@ -358,4 +360,12 @@ My Leetcode problem-solving journey using java
 | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0643-maximum-average-subarray-i) |
 | [1652-defuse-the-bomb](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1652-defuse-the-bomb) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
