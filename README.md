@@ -94,6 +94,7 @@ My Leetcode problem-solving journey using java
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -111,6 +112,7 @@ My Leetcode problem-solving journey using java
 | [2965-find-missing-and-repeated-values](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2965-find-missing-and-repeated-values) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3120-count-the-number-of-special-characters-i) |
 | [3146-permutation-difference-between-two-strings](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3146-permutation-difference-between-two-strings) |
+| [3842-toggle-light-bulbs](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3842-toggle-light-bulbs) |
 | [3945-digit-frequency-score](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3945-digit-frequency-score) |
 ## Math
 |  |
@@ -187,6 +189,7 @@ My Leetcode problem-solving journey using java
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 | [3536-maximum-product-of-two-digits](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3536-maximum-product-of-two-digits) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3842-toggle-light-bulbs) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -255,6 +258,7 @@ My Leetcode problem-solving journey using java
 | [2161-partition-array-according-to-given-pivot](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2582-pass-the-pillow](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2582-pass-the-pillow) |
+| [3842-toggle-light-bulbs](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3894-traffic-signal-color) |
 | [3959-check-good-integer](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3959-check-good-integer) |
 ## Binary Search
