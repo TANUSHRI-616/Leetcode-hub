@@ -97,6 +97,7 @@ My Leetcode problem-solving journey using java
 | [2965-find-missing-and-repeated-values](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2965-find-missing-and-repeated-values) |
 | [3151-special-array-i](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3151-special-array-i) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
+| [3289-the-two-sneaky-numbers-of-digitville](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3842-toggle-light-bulbs](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3842-toggle-light-bulbs) |
@@ -119,6 +120,7 @@ My Leetcode problem-solving journey using java
 | [2965-find-missing-and-repeated-values](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2965-find-missing-and-repeated-values) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3120-count-the-number-of-special-characters-i) |
 | [3146-permutation-difference-between-two-strings](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3146-permutation-difference-between-two-strings) |
+| [3289-the-two-sneaky-numbers-of-digitville](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3842-toggle-light-bulbs](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3842-toggle-light-bulbs) |
 | [3945-digit-frequency-score](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3945-digit-frequency-score) |
 ## Math
@@ -159,6 +161,7 @@ My Leetcode problem-solving journey using java
 | [2769-find-the-maximum-achievable-number](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2769-find-the-maximum-achievable-number) |
 | [2843-count-symmetric-integers](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2843-count-symmetric-integers) |
 | [2965-find-missing-and-repeated-values](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2965-find-missing-and-repeated-values) |
+| [3289-the-two-sneaky-numbers-of-digitville](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3360-stone-removal-game](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3360-stone-removal-game) |
 | [3516-find-closest-person](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3516-find-closest-person) |
