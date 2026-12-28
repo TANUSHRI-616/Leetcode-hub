@@ -95,6 +95,7 @@ My Leetcode problem-solving journey using java
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3842-toggle-light-bulbs](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -279,6 +280,7 @@ My Leetcode problem-solving journey using java
 | [0724-find-pivot-index](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0724-find-pivot-index) |
 | [1732-find-the-highest-altitude](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1732-find-the-highest-altitude) |
 | [2485-find-the-pivot-integer](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2485-find-the-pivot-integer) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Pigeonhole Principle
 |  |
 | ------- |
