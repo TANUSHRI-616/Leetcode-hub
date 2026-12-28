@@ -99,6 +99,7 @@ My Leetcode problem-solving journey using java
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3842-toggle-light-bulbs](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3842-toggle-light-bulbs) |
+| [3898-find-the-degree-of-each-vertex](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3898-find-the-degree-of-each-vertex) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
@@ -316,6 +317,7 @@ My Leetcode problem-solving journey using java
 | [1572-matrix-diagonal-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1572-matrix-diagonal-sum) |
 | [2614-prime-in-diagonal](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2614-prime-in-diagonal) |
 | [2965-find-missing-and-repeated-values](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2965-find-missing-and-repeated-values) |
+| [3898-find-the-degree-of-each-vertex](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -385,4 +387,8 @@ My Leetcode problem-solving journey using java
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0672-bulb-switcher-ii) |
+## Graph Theory
+|  |
+| ------- |
+| [3898-find-the-degree-of-each-vertex](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3898-find-the-degree-of-each-vertex) |
 <!---LeetCode Topics End-->
