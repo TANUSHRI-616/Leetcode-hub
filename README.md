@@ -230,6 +230,7 @@ My Leetcode problem-solving journey using java
 | [1679-max-number-of-k-sum-pairs](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1768-merge-strings-alternately](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1768-merge-strings-alternately) |
 | [2000-reverse-prefix-of-word](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2000-reverse-prefix-of-word) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2161-partition-array-according-to-given-pivot) |
@@ -360,6 +361,7 @@ My Leetcode problem-solving journey using java
 | [0206-reverse-linked-list](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0237-delete-node-in-a-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0876-middle-of-the-linked-list) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Sliding Window
 |  |
 | ------- |
