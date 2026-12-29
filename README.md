@@ -98,6 +98,7 @@ My Leetcode problem-solving journey using java
 | [3151-special-array-i](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3151-special-array-i) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3842-toggle-light-bulbs](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3842-toggle-light-bulbs) |
@@ -210,6 +211,7 @@ My Leetcode problem-solving journey using java
 | [0389-find-the-difference](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0389-find-the-difference) |
 | [0672-bulb-switcher-ii](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0672-bulb-switcher-ii) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1684-count-the-number-of-consistent-strings) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3954-sum-of-compatible-numbers-in-range-i](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
 ## Counting
 |  |
@@ -331,6 +333,7 @@ My Leetcode problem-solving journey using java
 | [0509-fibonacci-number](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0509-fibonacci-number) |
 | [1025-divisor-game](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1025-divisor-game) |
 | [1395-count-number-of-teams](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1395-count-number-of-teams) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 | [3954-sum-of-compatible-numbers-in-range-i](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
 ## Game Theory
@@ -396,5 +399,14 @@ My Leetcode problem-solving journey using java
 ## Graph Theory
 |  |
 | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3898-find-the-degree-of-each-vertex) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
