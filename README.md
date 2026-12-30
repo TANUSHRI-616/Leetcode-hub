@@ -137,6 +137,7 @@ My Leetcode problem-solving journey using java
 | [0029-divide-two-integers](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0029-divide-two-integers) |
 | [0048-rotate-image](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0189-rotate-array) |
+| [0279-perfect-squares](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0279-perfect-squares) |
 | [0319-bulb-switcher](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0523-continuous-subarray-sum) |
@@ -336,6 +337,7 @@ My Leetcode problem-solving journey using java
 ## Dynamic Programming
 |  |
 | ------- |
+| [0279-perfect-squares](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0279-perfect-squares) |
 | [0392-is-subsequence](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0509-fibonacci-number) |
 | [1025-divisor-game](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1025-divisor-game) |
@@ -402,6 +404,7 @@ My Leetcode problem-solving journey using java
 ## Breadth-First Search
 |  |
 | ------- |
+| [0279-perfect-squares](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0279-perfect-squares) |
 | [0672-bulb-switcher-ii](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0672-bulb-switcher-ii) |
 ## Graph Theory
 |  |
@@ -416,4 +419,12 @@ My Leetcode problem-solving journey using java
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0279-perfect-squares) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0279-perfect-squares) |
 <!---LeetCode Topics End-->
