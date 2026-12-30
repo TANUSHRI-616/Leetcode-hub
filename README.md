@@ -139,6 +139,7 @@ My Leetcode problem-solving journey using java
 | [0189-rotate-array](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0189-rotate-array) |
 | [0279-perfect-squares](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0279-perfect-squares) |
 | [0319-bulb-switcher](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0319-bulb-switcher) |
+| [0365-water-and-jug-problem](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0365-water-and-jug-problem) |
 | [0509-fibonacci-number](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0523-continuous-subarray-sum) |
 | [0672-bulb-switcher-ii](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0672-bulb-switcher-ii) |
@@ -318,10 +319,12 @@ My Leetcode problem-solving journey using java
 ## Euclidean Algorithm
 |  |
 | ------- |
+| [0365-water-and-jug-problem](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0365-water-and-jug-problem) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Greatest Common Divisor
 |  |
 | ------- |
+| [0365-water-and-jug-problem](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0365-water-and-jug-problem) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Matrix
 |  |
@@ -400,11 +403,13 @@ My Leetcode problem-solving journey using java
 ## Depth-First Search
 |  |
 | ------- |
+| [0365-water-and-jug-problem](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0365-water-and-jug-problem) |
 | [0672-bulb-switcher-ii](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0672-bulb-switcher-ii) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0279-perfect-squares](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0279-perfect-squares) |
+| [0365-water-and-jug-problem](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0365-water-and-jug-problem) |
 | [0672-bulb-switcher-ii](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0672-bulb-switcher-ii) |
 ## Graph Theory
 |  |
@@ -427,4 +432,12 @@ My Leetcode problem-solving journey using java
 |  |
 | ------- |
 | [0279-perfect-squares](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0279-perfect-squares) |
+## Bézout's Lemma
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0365-water-and-jug-problem) |
+## Extended Euclidean Algorithm
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0365-water-and-jug-problem) |
 <!---LeetCode Topics End-->
