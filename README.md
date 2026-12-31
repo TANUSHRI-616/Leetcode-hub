@@ -414,6 +414,7 @@ My Leetcode problem-solving journey using java
 ## Graph Theory
 |  |
 | ------- |
+| [1791-find-center-of-star-graph](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1791-find-center-of-star-graph) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Topological Sort
