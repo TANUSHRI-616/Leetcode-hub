@@ -142,6 +142,7 @@ My Leetcode problem-solving journey using java
 | [0279-perfect-squares](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0279-perfect-squares) |
 | [0319-bulb-switcher](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0319-bulb-switcher) |
 | [0365-water-and-jug-problem](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0365-water-and-jug-problem) |
+| [0441-arranging-coins](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0441-arranging-coins) |
 | [0509-fibonacci-number](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0523-continuous-subarray-sum) |
 | [0672-bulb-switcher-ii](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0672-bulb-switcher-ii) |
@@ -295,6 +296,7 @@ My Leetcode problem-solving journey using java
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0240-search-a-2d-matrix-ii](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0240-search-a-2d-matrix-ii) |
+| [0441-arranging-coins](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0441-arranging-coins) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Timsort
 |  |
