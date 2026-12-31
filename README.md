@@ -102,6 +102,7 @@ My Leetcode problem-solving journey using java
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+| [3731-find-missing-elements](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3842-toggle-light-bulbs](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3842-toggle-light-bulbs) |
@@ -127,6 +128,7 @@ My Leetcode problem-solving journey using java
 | [3120-count-the-number-of-special-characters-i](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3120-count-the-number-of-special-characters-i) |
 | [3146-permutation-difference-between-two-strings](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3146-permutation-difference-between-two-strings) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
+| [3731-find-missing-elements](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3731-find-missing-elements) |
 | [3842-toggle-light-bulbs](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3842-toggle-light-bulbs) |
 | [3945-digit-frequency-score](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3945-digit-frequency-score) |
 ## Math
@@ -209,6 +211,7 @@ My Leetcode problem-solving journey using java
 | [2784-check-if-array-is-good](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2784-check-if-array-is-good) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 | [3536-maximum-product-of-two-digits](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3536-maximum-product-of-two-digits) |
+| [3731-find-missing-elements](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3842-toggle-light-bulbs](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3842-toggle-light-bulbs) |
 ## Bit Manipulation
