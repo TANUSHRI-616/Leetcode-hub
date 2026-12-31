@@ -176,6 +176,7 @@ My Leetcode problem-solving journey using java
 | [2614-prime-in-diagonal](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2614-prime-in-diagonal) |
 | [2652-sum-multiples](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2652-sum-multiples) |
 | [2729-check-if-the-number-is-fascinating](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2729-check-if-the-number-is-fascinating) |
+| [2739-total-distance-traveled](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2739-total-distance-traveled) |
 | [2769-find-the-maximum-achievable-number](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2769-find-the-maximum-achievable-number) |
 | [2843-count-symmetric-integers](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2843-count-symmetric-integers) |
 | [2965-find-missing-and-repeated-values](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2965-find-missing-and-repeated-values) |
@@ -296,6 +297,7 @@ My Leetcode problem-solving journey using java
 | [2161-partition-array-according-to-given-pivot](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2582-pass-the-pillow](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2582-pass-the-pillow) |
+| [2739-total-distance-traveled](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2739-total-distance-traveled) |
 | [3360-stone-removal-game](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3894-traffic-signal-color) |
