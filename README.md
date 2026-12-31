@@ -94,6 +94,7 @@ My Leetcode problem-solving journey using java
 | [2185-counting-words-with-a-given-prefix](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2255-count-prefixes-of-a-given-string) |
+| [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 | [2614-prime-in-diagonal](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2614-prime-in-diagonal) |
 | [2784-check-if-array-is-good](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2784-check-if-array-is-good) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2956-find-common-elements-between-two-arrays) |
@@ -165,6 +166,7 @@ My Leetcode problem-solving journey using java
 | [2235-add-two-integers](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2235-add-two-integers) |
 | [2396-strictly-palindromic-number](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2396-strictly-palindromic-number) |
 | [2413-smallest-even-multiple](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2413-smallest-even-multiple) |
+| [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 | [2469-convert-the-temperature](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2469-convert-the-temperature) |
 | [2485-find-the-pivot-integer](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2485-find-the-pivot-integer) |
 | [2544-alternating-digit-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2544-alternating-digit-sum) |
