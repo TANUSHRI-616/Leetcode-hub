@@ -123,6 +123,7 @@ My Leetcode problem-solving journey using java
 | [1832-check-if-the-sentence-is-pangram](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2729-check-if-the-number-is-fascinating](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2729-check-if-the-number-is-fascinating) |
 | [2784-check-if-array-is-good](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2784-check-if-array-is-good) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2956-find-common-elements-between-two-arrays) |
 | [2965-find-missing-and-repeated-values](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2965-find-missing-and-repeated-values) |
@@ -174,6 +175,7 @@ My Leetcode problem-solving journey using java
 | [2600-k-items-with-the-maximum-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2600-k-items-with-the-maximum-sum) |
 | [2614-prime-in-diagonal](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2614-prime-in-diagonal) |
 | [2652-sum-multiples](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2652-sum-multiples) |
+| [2729-check-if-the-number-is-fascinating](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2729-check-if-the-number-is-fascinating) |
 | [2769-find-the-maximum-achievable-number](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2769-find-the-maximum-achievable-number) |
 | [2843-count-symmetric-integers](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2843-count-symmetric-integers) |
 | [2965-find-missing-and-repeated-values](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2965-find-missing-and-repeated-values) |
