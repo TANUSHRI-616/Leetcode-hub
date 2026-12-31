@@ -147,6 +147,7 @@ My Leetcode problem-solving journey using java
 | [0523-continuous-subarray-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0523-continuous-subarray-sum) |
 | [0672-bulb-switcher-ii](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0672-bulb-switcher-ii) |
 | [1025-divisor-game](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1025-divisor-game) |
+| [1103-distribute-candies-to-people](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1103-distribute-candies-to-people) |
 | [1323-maximum-69-number](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1323-maximum-69-number) |
 | [1492-the-kth-factor-of-n](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1492-the-kth-factor-of-n) |
 | [1518-water-bottles](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1518-water-bottles) |
@@ -282,6 +283,7 @@ My Leetcode problem-solving journey using java
 | [0682-baseball-game](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0844-backspace-string-compare) |
 | [0867-transpose-matrix](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0867-transpose-matrix) |
+| [1103-distribute-candies-to-people](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1103-distribute-candies-to-people) |
 | [1518-water-bottles](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1518-water-bottles) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2161-partition-array-according-to-given-pivot) |
