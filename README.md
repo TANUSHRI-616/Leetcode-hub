@@ -171,6 +171,7 @@ My Leetcode problem-solving journey using java
 | [2485-find-the-pivot-integer](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2485-find-the-pivot-integer) |
 | [2544-alternating-digit-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2544-alternating-digit-sum) |
 | [2582-pass-the-pillow](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2582-pass-the-pillow) |
+| [2600-k-items-with-the-maximum-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2600-k-items-with-the-maximum-sum) |
 | [2614-prime-in-diagonal](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2614-prime-in-diagonal) |
 | [2652-sum-multiples](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2652-sum-multiples) |
 | [2769-find-the-maximum-achievable-number](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2769-find-the-maximum-achievable-number) |
@@ -278,6 +279,7 @@ My Leetcode problem-solving journey using java
 | [0881-boats-to-save-people](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0881-boats-to-save-people) |
 | [1323-maximum-69-number](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1323-maximum-69-number) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1561-maximum-number-of-coins-you-can-get) |
+| [2600-k-items-with-the-maximum-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2600-k-items-with-the-maximum-sum) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Simulation
 |  |
