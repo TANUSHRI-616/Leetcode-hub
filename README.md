@@ -307,6 +307,7 @@ My Leetcode problem-solving journey using java
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0240-search-a-2d-matrix-ii](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0240-search-a-2d-matrix-ii) |
+| [0278-first-bad-version](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0278-first-bad-version) |
 | [0441-arranging-coins](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0441-arranging-coins) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Timsort
@@ -457,4 +458,8 @@ My Leetcode problem-solving journey using java
 |  |
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0365-water-and-jug-problem) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
