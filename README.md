@@ -104,6 +104,7 @@ My Leetcode problem-solving journey using java
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
+| [3432-count-partitions-with-even-sum-difference](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3731-find-missing-elements](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -187,6 +188,7 @@ My Leetcode problem-solving journey using java
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3360-stone-removal-game](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3360-stone-removal-game) |
+| [3432-count-partitions-with-even-sum-difference](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3516-find-closest-person](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3516-find-closest-person) |
 | [3536-maximum-product-of-two-digits](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3536-maximum-product-of-two-digits) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3658-gcd-of-odd-and-even-sums) |
@@ -327,6 +329,7 @@ My Leetcode problem-solving journey using java
 | [0724-find-pivot-index](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0724-find-pivot-index) |
 | [1732-find-the-highest-altitude](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/1732-find-the-highest-altitude) |
 | [2485-find-the-pivot-integer](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2485-find-the-pivot-integer) |
+| [3432-count-partitions-with-even-sum-difference](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Pigeonhole Principle
 |  |
