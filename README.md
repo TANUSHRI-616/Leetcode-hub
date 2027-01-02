@@ -102,6 +102,7 @@ My Leetcode problem-solving journey using java
 | [2965-find-missing-and-repeated-values](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2965-find-missing-and-repeated-values) |
 | [3151-special-array-i](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3151-special-array-i) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
+| [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3731-find-missing-elements](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3731-find-missing-elements) |
@@ -182,6 +183,7 @@ My Leetcode problem-solving journey using java
 | [2769-find-the-maximum-achievable-number](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2769-find-the-maximum-achievable-number) |
 | [2843-count-symmetric-integers](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2843-count-symmetric-integers) |
 | [2965-find-missing-and-repeated-values](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2965-find-missing-and-repeated-values) |
+| [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3360-stone-removal-game](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3360-stone-removal-game) |
@@ -300,6 +302,7 @@ My Leetcode problem-solving journey using java
 | [2180-count-integers-with-even-digit-sum](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2582-pass-the-pillow](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2582-pass-the-pillow) |
 | [2739-total-distance-traveled](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/2739-total-distance-traveled) |
+| [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3360-stone-removal-game](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3894-traffic-signal-color) |
@@ -464,4 +467,8 @@ My Leetcode problem-solving journey using java
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/0278-first-bad-version) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/TANUSHRI-616/Leetcode-hub/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 <!---LeetCode Topics End-->
